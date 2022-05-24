@@ -20,6 +20,7 @@
 * Kevin en hopelijk de opdrachtgever zijn bij de expo.
 * Discord als communicatiemiddel, liefst wel een keer per week fysiek. Op maandag is Kevin in Amsterdam, op dinsdag en vrijdag op kantoor in Utrecht.
 * Alle user stories uitwerken.
+* Wekelijks feedbackmoment met Winnie op maandag in Amsterdam, van 13:00 tot circa 13:10.
 
 **Winnie**
 * Rond font is speels, daar is Winnie positief over. Net als de kleuren.
