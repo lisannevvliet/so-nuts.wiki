@@ -28,6 +28,9 @@
 * Verschil tussen voeding en beweging duidelijk aangeven.
 * Hoog contrast voor slechtzienden en kleurenblinden.
 
+**Wouter**
+* Geen voorkeur voor server-side of client-side.
+
 **Notities van Farrahton**
 * Voeding eiwitten en sport allebei
 * Fysio en diëtist
