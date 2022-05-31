@@ -43,7 +43,7 @@
 **Wouter**
 * Geen voorkeur voor server-side of client-side.
 
-# Sprint 1 feedback van Winnie en Kevin
+# Sprint 1 feedback Chippr
 * Zorgen dat het aantal knoppen bovenaan de questionnaire dynamisch is in aantal.
 * Progress bar implementeren in plaats van "Vraag 1/3".
 * Nadenken over gebruikersvriendelijkheid en technische performance als er 27/28 vragen zijn.
