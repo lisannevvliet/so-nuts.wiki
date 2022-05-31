@@ -1,3 +1,18 @@
+# Inhoudsopgave
+- [Kick-off Meesterproef](#kick-off-meesterproef)
+- [Kennismakingsgesprek Chippr](#kennismakingsgesprek-chippr)
+
+# Kick-off Meesterproef
+* Optioneel: Opdrachtgever e-mailen.
+* Het doel is om zo ver mogelijk te komen.
+* Elke maandag spreken wij onze coach Vasilis en elke vrijdag onze opdrachtgever Chippr.
+* Elke woensdag zijn de code reviews en donderdag de design reviews. Hiervoor moeten wij ons inschrijven!
+* Wekelijks na het gesprek met de opdrachtgever de sprint plannen (en in de wiki documenteren).
+* Niet ontwerpen in Figma of Adobe XD, maar meteen maken in CSS.
+* Content-first ontwerpen.
+* Coachgesprek standaard op dinsdag i.p.v. maandag.
+
+# Kennismakingsgesprek Chippr
 **Kevin**
 * Voorheen genaamd HP2 Consulting.
 * Vandaag wordt het eerste endpoint opgeleverd.
@@ -23,7 +38,7 @@
 * Alle user stories uitwerken.
 * Wekelijks feedbackmoment met Winnie op maandag in Amsterdam, van 13:00 tot circa 13:10.
 
-**Winnie feedback-momentje**
+**Winnie**
 * Rond font is speels, daar is Winnie positief over. Net als de kleuren.
 * Beloofd om labels bij iconen te plaatsen.
 * Verschil tussen voeding en beweging duidelijk aangeven.
