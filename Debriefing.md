@@ -1,2 +1,0 @@
-[![](https://user-images.githubusercontent.com/90243819/170223155-e53e1810-88e4-457b-9083-01c2dcf327aa.png)](https://docs.google.com/document/d/1R5HVgPdiCVJCGNbnVKR9X-X0atmrH7mgfbT267NiflY/edit?usp=sharing)
-[![](https://user-images.githubusercontent.com/90243819/170223181-667cfdfd-e542-47a4-871d-d94f4cd3c3f5.png)](https://docs.google.com/document/d/1R5HVgPdiCVJCGNbnVKR9X-X0atmrH7mgfbT267NiflY/edit?usp=sharing)
