@@ -1,1 +1,1 @@
-Welcome to the so-nuts wiki!
+Welcome to the SO-NUTS wiki!
