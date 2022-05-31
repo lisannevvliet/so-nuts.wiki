@@ -1,4 +1,4 @@
-## Inhoudsopgave
+# Inhoudsopgave
 - [Kick-off Meesterproef](#kick-off-meesterproef)
 - [Kennismakingsgesprek Chippr](#kennismakingsgesprek-chippr)
 
