@@ -1,8 +1,8 @@
-# Inhoudsopgave
+## Inhoudsopgave
 - [Kick-off Meesterproef](#kick-off-meesterproef)
 - [Kennismakingsgesprek Chippr](#kennismakingsgesprek-chippr)
 
-# Kick-off Meesterproef
+## Kick-off Meesterproef
 * Optioneel: Opdrachtgever e-mailen.
 * Het doel is om zo ver mogelijk te komen.
 * Elke maandag spreken wij onze coach Vasilis en elke vrijdag onze opdrachtgever Chippr.
@@ -12,7 +12,7 @@
 * Content-first ontwerpen.
 * Coachgesprek standaard op dinsdag i.p.v. maandag.
 
-# Kennismakingsgesprek Chippr
+## Kennismakingsgesprek Chippr
 **Kevin**
 * Voorheen genaamd HP2 Consulting.
 * Vandaag wordt het eerste endpoint opgeleverd.
