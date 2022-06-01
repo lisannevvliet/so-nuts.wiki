@@ -12,4 +12,4 @@ De vragen komen uit een API, die momenteel nog niet gedeeld is met ons. Om toch 
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-1.herokuapp.com/)
 
-...
+Aangezien we nog niet helemaal tevreden waren met de css voor de questionnaire willen we dit nog voor het feedback moment op maandagmiddag aanpassen. Na afloop van dit gesprek gaan we de feedback implementeren. Bovendien kregen we te horen dat we deze week écht de API zullen krijgen. Op dinsdag kregen we de link hiervoor, maar deze API is nog verre van compleet. Toch willen wij deze week al een opzetje maken voor een dashboard die de gebruiker te zien krijgt na de intake.
