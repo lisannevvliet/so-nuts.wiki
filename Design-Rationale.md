@@ -1,5 +1,5 @@
+*In de Design Rationale schrijf je de [debriefing](https://github.com/cmda-minor-web/meesterproef-2122/blob/main/Debriefing.md), de probleem-definitie, toon je de oplossing en schrijf je een uitleg van de code. De Design Rationale is een verantwoording van je ontwerp. Als je in een team werkt kun je de Design Rationale als team schrijven. (TIP: Doe dit dan in de project repo)*
+
 # Debriefing
 [![](https://user-images.githubusercontent.com/90243819/170223155-e53e1810-88e4-457b-9083-01c2dcf327aa.png)](https://docs.google.com/document/d/1R5HVgPdiCVJCGNbnVKR9X-X0atmrH7mgfbT267NiflY/edit?usp=sharing)
 [![](https://user-images.githubusercontent.com/90243819/170223181-667cfdfd-e542-47a4-871d-d94f4cd3c3f5.png)](https://docs.google.com/document/d/1R5HVgPdiCVJCGNbnVKR9X-X0atmrH7mgfbT267NiflY/edit?usp=sharing)
-
-*In de Design Rationale schrijf je de [debriefing](https://github.com/cmda-minor-web/meesterproef-2122/blob/main/Debriefing.md), de probleem-definitie, toon je de oplossing en schrijf je een uitleg van de code. De Design Rationale is een verantwoording van je ontwerp. Als je in een team werkt kun je de Design Rationale als team schrijven. (TIP: Doe dit dan in de project repo)*
