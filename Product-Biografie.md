@@ -14,7 +14,6 @@
 
 ...
 
-
 # Lisanne
 
 ## Sprint 1
@@ -28,4 +27,3 @@
 **Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022
 
 ...
-
