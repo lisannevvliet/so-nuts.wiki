@@ -49,3 +49,25 @@
 * Nadenken over gebruikersvriendelijkheid en technische performance als er 27/28 vragen zijn.
 * De questionnaire is account-based.
 * Verschillende kleuren gebruiken voor voeding en beweging.
+
+# Sprint 1 feedback Robert
+- Alles alvast klaarzetten voor als de data in de API staat.
+- Wireflow maken.
+- Per pagina vereisten opzetten en uitwerken.
+
+# Sprint 1 feedback Koop
+- Vragen laten bundelen vanuit in API.
+- Client-side de volgende vraag inladen.
+- Mogelijkheid om antwoorden aan te passen prototypen en voorstellen aan Chippr. Laten zien, niet meteen luisteren naar een afwijzing.
+- Vragen naar hoe het gaat met de doelen.
+- Gamification toepassen.
+- Positief over dagelijkse notificatie voor streak.
+- Enrollment in één scherm, voor elk onderdeel één. Tijdens de questionnaire uitleggen waarom, dan is een enrollment niet nodig.
+- Progress bar even breed als tekst erboven maken.
+- Margin boven progress bar gelijk trekken.
+- Vraagteken toevoegen aan questionnaire, met informatie over hoe en wat
+
+# Sprint 1 feedback Sanne
+- Een makkelijkere manier om naar de dashboard te komen voor advies. Bijvoorbeeld 4 soorten mensen met de vraag op wie lijk je, zodat je op basis daarvan advies kan krijgen in plaats van dat je eerst een hele lange vragenlijst moet invullen.
+- Plaatjes zijn goed voor welvarende mensen die het kunnen veroorloven om wat zelfspot te hebben.
+- Positieve tone of voice.
