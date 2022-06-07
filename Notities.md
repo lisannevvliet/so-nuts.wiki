@@ -71,3 +71,7 @@
 - Een makkelijkere manier om naar de dashboard te komen voor advies. Bijvoorbeeld 4 soorten mensen met de vraag op wie lijk je, zodat je op basis daarvan advies kan krijgen in plaats van dat je eerst een hele lange vragenlijst moet invullen.
 - Plaatjes zijn goed voor welvarende mensen die het kunnen veroorloven om wat zelfspot te hebben.
 - Positieve tone of voice.
+
+# Sprint 2 feedback Wouter
+- Op Safari werken de notificaties via een service worker anders.
+- Sla in de local storage of URL het nummer van de huidige pagina op, zo kan het een SPA worden.
