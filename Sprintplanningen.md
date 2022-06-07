@@ -19,5 +19,9 @@ Aangezien we nog niet helemaal tevreden waren met de CSS voor de questionnaire, 
 **Code waar we op verder werken deze week:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
 **Live demo:** [Heroku app] (http://so-nuts-sprint-2.herokuapp.com/)
 
-Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wouter de Lead Frontend Developer, daarna Winnie de User Experience Designer en als laatste met Vasilis. Op basis daarvan hebben we besloten om prioriteit te geven aan.... 
+Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wouter de Lead Frontend Developer, daarna Winnie de User Experience Designer en als laatste met Vasilis. Op basis daarvan hebben we besloten om prioriteit te geven aan user story twee. Hier gaat Farrahton aan werken, dus het kiezen uit doelen, de frequentie ervan en dit opsturen om in een lijst te zetten die je kan afvinken als streak.
+
+_"Als gebruiker, wil ik na voltooien van de intake 2 lijsten met aanbevelingen krijgen (gericht op bewegen en voeding), zodat je op basis van deze lijst een keuze kan maken aan welke onderwerpen je moet gaan werken."_
+
+Nu de API tevens 'zo goed als' is aangeleverd, gaat Lisanne zich focussen op het versturen van de questionnaire en de JSON opslaan om die als fallback te gebruiken wanneer er geen internet is. 
 
