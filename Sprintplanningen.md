@@ -9,7 +9,15 @@ De vragen komen uit een API, die momenteel nog niet gedeeld is met ons. Om toch 
 
 # Sprint 2
 **Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
+**Code waar we op verder werken deze week:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-1.herokuapp.com/)
 
 Aangezien we nog niet helemaal tevreden waren met de CSS voor de questionnaire, willen we dit nog voor het feedback moment op maandagmiddag aanpassen. Na afloop van dit gesprek gaan we de feedback implementeren. Bovendien kregen we te horen dat we deze week écht de API zullen krijgen. Op dinsdag kregen we de link hiervoor, maar deze API is nog verre van compleet. Toch willen wij deze week al een opzetje maken voor een dashboard die de gebruiker te zien krijgt na de intake.
+
+# Sprint 3
+**Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
+**Code waar we op verder werken deze week:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
+**Live demo:** [Heroku app] (http://so-nuts-sprint-2.herokuapp.com/)
+
+Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wouter de Lead Frontend Developer, daarna Winnie de User Experience Designer en als laatste met Vasilis. Op basis daarvan hebben we besloten om prioriteit te geven aan.... 
+
