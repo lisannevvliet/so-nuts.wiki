@@ -75,3 +75,11 @@
 # Sprint 2 feedback Wouter
 - Op Safari werken de notificaties via een service worker anders.
 - Sla in de local storage of URL het nummer van de huidige pagina op, zo kan het een SPA worden.
+
+# Sprint 2 feedback Sanne
+* Maak de onboarding aantrekkelijker om in te vullen.
+* Maak het dashboard simpeler.
+
+# Sprint 2 feedback Joost
+* Zet de routes in een apart bestand, zoals Tom.
+* Maak een aparte variabele voor de base URL van de API.
