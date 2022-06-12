@@ -9,19 +9,25 @@ De vragen komen uit een API, die momenteel nog niet gedeeld is met ons. Om toch 
 
 # Sprint 2
 **Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022  
-**Code waar we op verder werken deze week:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-1.herokuapp.com/)
+**Code startpunt:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
+**Live demo startpunt:** [Heroku app](https://so-nuts-sprint-1.herokuapp.com/)
 
 Aangezien we nog niet helemaal tevreden waren met de CSS voor de questionnaire, willen we dit nog voor het feedback moment op maandagmiddag aanpassen. Na afloop van dit gesprek gaan we de feedback implementeren. Bovendien kregen we te horen dat we deze week écht de API zullen krijgen. Op dinsdag kregen we de link hiervoor, maar deze API is nog verre van compleet. Toch willen wij deze week al een opzetje maken voor een dashboard die de gebruiker te zien krijgt na de intake.
 
 # Sprint 3
 **Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
-**Code waar we op verder werken deze week:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
-**Live demo:** [Heroku app] (http://so-nuts-sprint-2.herokuapp.com/)
+**Code startpunt:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
+**Live demo startpunt:** [Heroku app](http://so-nuts-sprint-2.herokuapp.com/)
 
-Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wouter de Lead Frontend Developer, daarna Winnie de User Experience Designer en als laatste met Vasilis. Op basis daarvan hebben we besloten om prioriteit te geven aan user story twee. Hier gaat Farrahton aan werken, dus het kiezen uit doelen, de frequentie ervan en dit opsturen om in een lijst te zetten die je kan afvinken als streak.
+Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wouter de lead front-end developer, daarna Winnie de user experience designer en als laatste met Vasilis. Op basis daarvan hebben we besloten om prioriteit te geven aan user story twee. Hier gaat Farrahton aan werken, dus het kiezen uit doelen, de frequentie ervan en dit opsturen om in een lijst te zetten die je kan afvinken als streak.
 
-_"Als gebruiker, wil ik na voltooien van de intake 2 lijsten met aanbevelingen krijgen (gericht op bewegen en voeding), zodat je op basis van deze lijst een keuze kan maken aan welke onderwerpen je moet gaan werken."_
+*"Als gebruiker, wil ik na voltooien van de intake 2 lijsten met aanbevelingen krijgen (gericht op bewegen en voeding), zodat je op basis van deze lijst een keuze kan maken aan welke onderwerpen je moet gaan werken."*
 
-Nu de API tevens 'zo goed als' is aangeleverd, gaat Lisanne zich focussen op het versturen van de questionnaire en de JSON opslaan om die als fallback te gebruiken wanneer er geen internet is. 
+Nu de API tevens 'zo goed als' is aangeleverd, gaat Lisanne zich focussen op het opslaan van de JSON om die als fallback te gebruiken wanneer er geen internet is en het versturen van de questionnaire.
 
+# Sprint 3
+**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
+**Code startpunt:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-3)
+**Live demo startpunt:** [Heroku app](http://so-nuts-sprint-3.herokuapp.com/)
+
+...
