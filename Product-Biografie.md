@@ -18,7 +18,25 @@ Tijdens Hemelvaart-weekend ben ik evengoed verder gaan coderen. Ik wilde graag n
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-2.herokuapp.com/)
 
-...
+- CSS design v2 (deze laten zien aan Chippr) Paar responsiveness dingen aangepast. 
+
+- Modules begin javascript per pagina
+We kregen steeds langere JavaScript code, waardoor we toch echt de modules gingen moesten gaan implementeren zoals we bij WAFS hebben geleerd. Ik begon hier met het maken van nieuwe JS files per pagina in plaats van per functie.
+
+- Dashboard concept
+Tijdens de poging tot een eerst concept voor een dashboard merkte ik dat Vasilis zijn uitspraak over de een landingspagina maken voordat je aan de rest van de content begint inderdaad niet een heel handig benadering kan zijn. Ik wel iets neergezet, omdat ik niet met lege handen aan wilde komen, maar ben er niet tevreden mee. Winnie daarentegen vond het wel mooi, ook nadat ik nog een keer zei dat wij het niet mooi vonden en het wilde aanpassen. Ook tijdens de design reviews verschilden de meningen hierover of we dan wel of niet willen focussen 
+<!-- volgens mij zeg ik hierboven ook veel over week 3 -->
+
+- navigatiebalk(en)
+Ik heb twee soorten navigatiebalken ontworpen. Degene met de 'pop-up' sloeg goed aan bij Winnie. 
+
+- JSON structuur 
+Op vrijdagavond hebben we samen nog wat dingen aangepast, aangezien ze de JSON structuur weer veranderd hadden. Hierdoor is de ap weer dynamisch en kan het zo gebruikt worden op het moment dat de API daadwerkelijk data heeft. 
+
+- Concept ideeen: Vanwege het feit dat ik zoveel moeite had om dingen te maken zonder de API heb ik deze week ook juist veel gebrainstormd over mogelijke concepten voor de app. Dingen die nog niet in de API staan zijn juist van toegevoegde waarde voor de opdrachtgevers. De twee concepten waar we op ons willen richten zijn een streak element voor de doelen en een so nuts community creeeren. Mensen die bijvoorbeeld samenwonened/getrouwd of iets dergelijks hebben ingevuld zouden samen met hun partner een soort wedstrijd kunnen houden per week. Hun streaks worden weergegeven in een grafiek en je kan zien wie er het hoogste heeft. Mensen die alleenstaand zijn hoeven niet getreurd te zijn: zij kunnen tegen met andere mensen op de SO-NUTS app spelen. Sockets toepassen om bijvoorbeeld extra motivatie te sturen naar de ander.
+
+Uiteraard heb ik Lisanne haar code weer bestudeerd, zodat ik de hele app natuuurlijk begrijp. Om dit nog leerzamer te maken heb ik de comments in de JavaScript gezet, zowel voor mijzelf als voor andere developers.
+
 
 
 ## Sprint 3
@@ -26,7 +44,35 @@ Tijdens Hemelvaart-weekend ben ik evengoed verder gaan coderen. Ik wilde graag n
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-3.herokuapp.com/)
 
-...
+Deze week heb ik mij vooral gefocust op user story twee.
+
+“Als gebruiker, wil ik na voltooien van de intake 2 lijsten met aanbevelingen krijgen (gericht op bewegen en voeding), zodat je op basis van deze lijst een keuze kan maken aan welke onderwerpen je moet gaan werken.”
+
+Aangezien de API nog steeds niet gevuld is met genoeg data, maar we het toch dynamisch willen houden, heb ik het gedaan met de twee voorbeelden die er wel in zijn te vinden: peulvruchten en groenten. Vanwege mogelijke marge conflicten heb ik een nieuwe route aangemaakt om in te werken. Ook omdat we niet helemaal tevreden zijn met de dashboard leek mij dit een goed idee, want op deze manier kan dit mogelijk de nieuwe dashboard pagina worden. 
+
+Ik begon vooral met de JavaScript (en HTML), omdat ik het hier vaak langer over doe dan de CSS. Eerst maakte ik comments met de functies die nodig zijn: een doel uitkiezen,  deze als HTML renderen en het afvinken wanneer je het doel hebt uitgevoerd. In de eerste instantie wilde ik het ook gelijk opslaan in de localStorage, maar op een gegeven moment ging er hier iets fout door een bug in het maken van de arrays. Ik had namelijk ook moeite met het maken van een array die er zo uitziet:
+
+[ 
+
+	{ 
+goal_name: checkbox.value[0]: {
+                repetition: 0,
+                total_repetition: total_repetition[index].value,
+                timeframe: timeframe[index].value,
+                completed: false
+	}
+} 
+goal_name: checkbox.value[1]: {
+                repetition: 0,
+                total_repetition: total_repetition[index].value,
+                timeframe: timeframe[index].value,
+                completed: false
+	}
+}
+
+]
+
+Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht.
 
 # Lisanne
 
