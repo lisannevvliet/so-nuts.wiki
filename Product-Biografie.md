@@ -68,6 +68,15 @@ goal_name: checkbox.value[1]: {
 
 Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht.
 
+## Sprint 4
+**Data:** Maandag 13 juni 2022 - woensdag 17 juni 2022  
+**Code:** [GitHub]()  
+**Live demo:** [Heroku app]()
+
+
+Maandag in Adobe XD nieuw design voor goals pagina. Uit het feedback moment van Winnie kwam dat zij toch echt weel meerwaarde ziet in het behouden van de navigatiebalk en elementen in de dashboard. Volgens haar zijn het dingen die het meer ons eigen maken, zoals bijvoorbeeld de quote. Deze week ga ik daarom kijken hoe we het gaan incorporeren op een manier waar wij zelf ook tevreden mee zijn. Ook heb ik alvast een beginnetje gemaakt met het Adobe XD design in CSS te zetten en wat foto bestanden opgeruimd. 
+
+
 # Lisanne
 
 ## Sprint 1
