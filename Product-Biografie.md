@@ -43,9 +43,9 @@ Deze week heb ik mij vooral gefocust op user story twee.
 
 “Als gebruiker, wil ik na voltooien van de intake 2 lijsten met aanbevelingen krijgen (gericht op bewegen en voeding), zodat je op basis van deze lijst een keuze kan maken aan welke onderwerpen je moet gaan werken.”
 
-Aangezien de API nog steeds niet gevuld is met genoeg data, maar we het toch dynamisch willen houden, heb ik het gedaan met de twee voorbeelden die er wel in zijn te vinden: peulvruchten en groenten. Vanwege mogelijke marge conflicten heb ik een nieuwe route aangemaakt om in te werken. Ook omdat we niet helemaal tevreden zijn met de dashboard leek mij dit een goed idee, want op deze manier kan dit mogelijk de nieuwe dashboard pagina worden. 
+Aangezien de API nog steeds niet gevuld is met genoeg data, maar we het toch dynamisch willen houden, heb ik het gedaan met de twee voorbeelden die er wel in zijn te vinden: peulvruchten en groenten. Vanwege mogelijke merge conflicten heb ik een nieuwe route aangemaakt om in te werken. Ook omdat we niet helemaal tevreden zijn met de dashboard leek mij dit een goed idee, want op deze manier kan dit mogelijk de nieuwe dashboard pagina worden. 
 
-Ik begon vooral met de JavaScript (en HTML), omdat ik het hier vaak langer over doe dan de CSS. Eerst maakte ik comments met de functies die nodig zijn: een doel uitkiezen,  deze als HTML renderen en het afvinken wanneer je het doel hebt uitgevoerd. In de eerste instantie wilde ik het ook gelijk opslaan in de localStorage, maar op een gegeven moment ging er hier iets fout door een bug in het maken van de arrays. Ik had namelijk ook moeite met het maken van een array die er zo uitziet:
+Ik begon vooral met de JavaScript (en HTML), omdat ik hier vaak langer over doe dan de CSS. Eerst maakte ik comments met de functies die nodig zijn: een doel uitkiezen, deze als HTML renderen en het afvinken wanneer je het doel hebt uitgevoerd. In de eerste instantie wilde ik het ook gelijk opslaan in de localStorage, maar op een gegeven moment ging er hier iets fout door een bug in het maken van de arrays. Ik had namelijk ook moeite met het maken van een array die er zo uitziet:
 ```
 [ 
 	{ 
@@ -73,7 +73,7 @@ Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iet
 **Code:** [GitHub]()  
 **Live demo:** [Heroku app]()
 
-Maandag in Adobe XD nieuw design voor goals pagina. Uit het feedback moment van Winnie kwam dat zij toch echt weel meerwaarde ziet in het behouden van de navigatiebalk en elementen in de dashboard. Volgens haar zijn het dingen die het meer ons eigen maken, zoals bijvoorbeeld de quote. Deze week ga ik daarom kijken hoe we het gaan incorporeren op een manier waar wij zelf ook tevreden mee zijn. Ook heb ik alvast een beginnetje gemaakt met het Adobe XD design in CSS zetten, wat foto bestanden opgeruimd en de oplossing in het Design Rationale geschreven. 
+Maandag heb ik in Adobe XD een nieuw design voor de goals pagina vormgegeven. Uit het feedback moment van Winnie kwam dat zij toch echt weel meerwaarde ziet in het behouden van de navigatiebalk en elementen in de dashboard. Volgens haar zijn het dingen die het meer ons eigen maken, zoals bijvoorbeeld de quote. Deze week ga ik daarom kijken hoe we het gaan incorporeren op een manier waar wij zelf ook tevreden mee zijn. Ook heb ik alvast een beginnetje gemaakt met het Adobe XD design in CSS zetten, wat foto bestanden opgeruimd en de oplossing in het Design Rationale geschreven. 
 
 <img width="1025" alt="ADOBE_XD_goal_page" src="https://user-images.githubusercontent.com/92303930/173430407-7a93c053-8bd8-4192-85e5-0314a6aca154.png">
 
