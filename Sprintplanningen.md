@@ -25,9 +25,9 @@ Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wou
 
 Nu de API tevens 'zo goed als' is aangeleverd, gaat Lisanne zich focussen op het opslaan van de JSON om die als fallback te gebruiken wanneer er geen internet is en het versturen van de questionnaire.
 
-# Sprint 3
+# Sprint 4
 **Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
 **Code startpunt:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-3)
 **Live demo startpunt:** [Heroku app](http://so-nuts-sprint-3.herokuapp.com/)
 
-...
+Naar aanleiding van het gesprek met Winnie zijn we tot de conclusie gekomen om alleen een profiel icoon en pagina toe te voegen aan de doelen pagina. Ook hebben wij ons er maar bij neergelegd dat verdere data uit de API het niet helemaal gaat worden. Daarom gaan we deze week focussen op het neerzetten van een database en op basis hiervan de doelen pagina te vullen. 
