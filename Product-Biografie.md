@@ -77,6 +77,8 @@ Maandag heb ik in Adobe XD een nieuw design voor de goals pagina vormgegeven. Ui
 
 <img width="1025" alt="ADOBE_XD_goal_page" src="https://user-images.githubusercontent.com/92303930/173430407-7a93c053-8bd8-4192-85e5-0314a6aca154.png">
 
+Op dinsdag hebben wij eindelijk de knoop doorgehakt en besloten om toch maar een eigen database op te zetten en op basis daarvan de goals pagina te maken. Zodat we de feedback van Vasilis over wat er gebeurd bij verschillende soorten vragen makkelijker en sneller kunnen toepassen, aangezien de kans klein is dat we nog op tijd een API krijgen die ook deze kenmerken bevat. 
+
 
 # Lisanne
 
