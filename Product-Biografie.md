@@ -77,7 +77,13 @@ Maandag heb ik in Adobe XD een nieuw design voor de goals pagina vormgegeven. Ui
 
 <img width="1025" alt="ADOBE_XD_goal_page" src="https://user-images.githubusercontent.com/92303930/173430407-7a93c053-8bd8-4192-85e5-0314a6aca154.png">
 
-Op dinsdag hebben wij eindelijk de knoop doorgehakt en besloten om toch maar een eigen database op te zetten en op basis daarvan de goals pagina te maken. Zodat we de feedback van Vasilis over wat er gebeurd bij verschillende soorten vragen makkelijker en sneller kunnen toepassen, aangezien de kans klein is dat we nog op tijd een API krijgen die ook deze kenmerken bevat. 
+Op dinsdag hebben wij eindelijk de knoop doorgehakt en besloten om toch maar een eigen database op te zetten en op basis daarvan de goals pagina te maken. Zodat we de feedback van Vasilis over wat er gebeurd bij verschillende soorten vragen makkelijker en sneller kunnen toepassen, aangezien de kans klein is dat we nog op tijd een API krijgen die deze kenmerken bevat. Verschillende soorten vragen heb ik vormgegeven in Adobe XD, maar vanwege de tijd gaan we ons toch focussen op één soort.
+
+Deze week nam ik de taak op mij om uit data op te halen en deze te renderen in HTML. Ik heb een for each geschreven voor ieder doel en deze vormgegeven. De zelfgemaakte database geeft meer ruimte voor variërende dynamische content. Nu had ik de mogelijkheid om bijpassende iconen gelijk al per doel toe te voegen. Ondertussen heb ik ook alle CSS in één bestand verplaatst. Bovendien heb ik een login pagina gemaakt en Lisanne geholpen (ja, die zagen jullie zeker niet aankomen hé) met wat dingen hierin zoals hoe je de button koppelt als deze buiten de form staat en gerenderde HTML waar de labels niet goed gekoppeld werden. Tussendoor heb ik een paar keer de routes veranderd zodat de customer journey fijn verloopt. De onboarding staat nu ook in een positievere toon op één scherm (3-4 schermen worden aangeraden voor onboardings, maar Koop wilde dit graag in 1 dus speciaal voor hem!) 
+
+
+
+
 
 
 # Lisanne
