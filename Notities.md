@@ -84,6 +84,9 @@
 * Zet de routes in een apart bestand, zoals Tom.
 * Maak een aparte variabele voor de base URL van de API.
 
+# Sprint 4 feedback Sanne
+* Maak de pop-up fullscreen.
+
 # Sprint 4 feedback Koop
 * Input veld moet groter.
 * Plus en voeg doel toe moeten label hebben.
