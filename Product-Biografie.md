@@ -141,4 +141,41 @@ Wat wij wel vervelend vinden, is dat wij de vierde sprint ingaan zonder een voll
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
 
+De vierde sprint begon ik met het modulariseren van de server-side JavaScript. Zo heb ik de get en post functies in losse bestanden gezet. Ook het omzetten van de antwoorden naar een compitabel formaat gebeurt nu middels een module. Daarnaast heb ik Farraton geholpen met het positioneren van de pop-up waarin nieuwe doelen kunnen worden toegevoegd, door deze bovenop de content te plaatsen en te centreren. De navigatiebalk van het dashboard stond ook niet helemaal onderaan, dus in de CSS heb ik iets aangepast om deze vast te zetten. De opties van de doelen werden, op de eerste na, niet getoond, dus dit heb ik gerepareerd. Daarnaast leek het mij handig als de voorheen geopende opties worden gesloten als de pop-up opnieuw wordt geopend. Maandagavond heb ik de JavaScript van de doelen pagina herschreven, zodat het leesbaarder, doeltreffender en efficiënter is. Terwijl ik hiermee bezig was, heb ik een aantal bugs verholpen. Zo werd er voorheen bij het toevoegen van nieuwe doelen tevens alle bestaande doelen toegevoegd, waardoor doelen er dubbel in kwamen te staan. Ook werkte het ophalen en inladen van de localStorage-doelen niet.
+
+Dinsdag ben ik begonnen met het implementeren van Supabase. Wij hadden nog steeds geen complete API ontvangen, en hadden besloten om zelf maar een database te implementeren. Eerst heb ik wat geexperimenteerd met Firebase, maar dit was complexer dan nodig voor ons project. Supabase bleek heel gemakkelijk te zijn in de installatie. Ik heb drie tabellen aangemaakt, waarvan één tusssentabel die nodig was voor een many-to-many relatie (zie de onderstaande afbeeldingen). Verder heb ik ervoor gezorgd dat de invulvelden moeten worden ingevuld voordat er naar de volgende vraag kan worden genavigeerd. Dit was een kleine uitdaging bij de vragen die bestonden uit meerdere mogelijkheden, zoals radio buttons en een tekstveld. 
+
+...
+
+Woensdag hield ik mij druk met het oplossen van bugs. Zo werden de total_repetition en timeframe van nieuwe doelen, op de eerste na, niet overgenomen in het overzicht. Ook werkte de plus-knop niet voor de doelen, op de eerste na. Omdat we hadden besloten om het dashboard te vervangen door de doelen pagina, heb ik alle onnodige bestanden van het dashboard verwijderd en de doelen pagina als standaard ingesteld. In de avond heb ik de hele HTML, CSS en JavaScript van de onboarding doorgelopen en opgeruimd. Daarnaast heb ik de HTML en JavaScript van de questionnaire schoongemaakt. Tijdens dit proces, kwam ik erachter dat de doelen op de questionnaire nog niet uit de API worden gehaald, en heb ik dit snel even geïmplementeerd. Verder heb ik wat geschoven in de HTML en JavaScript om onderdelen een logischere plek te geven. Ik ben eindeloos bezig geweest met het ervoor zorgen dat bij het toevoegen van nieuwe doelen, enkel die een event listener kregen, zodat er niet meerdere event listeners op één doel stonden. Ook hadden wij besloten om de opties te schappen, in verband met tijdsnood, dus heb ik deze beslissing in de code verwerkt.
+
+Donderdag had Farrahton de login pagina af, en heb ik deze ingesteld als standaard pagina. Daarnaast heb ik wat kleine wijzigingen aangebracht, zoals het type van een e-mailadres aanpassen van text naar email, velden required maken en de submit knoppen laten werken (met de hulp van Farrahton). Wij besloten om een vaste total_repetition en timeframe in te stellen, en ik verwijderde de optie om dit als gebruiker zijnde aan te passen. Verder heb ik Supabase geïmplementeerd op de login pagina. Er wordt eerst gekeken of de gebruiker al bestaat in de database. Als dit zo is, wordt er doorgegeven of die de questionnaire af afgerond heeft en op basis hiervan doorgestuurd naar de juiste pagina. Als de gebruiker nog niet bestaat, wordt deze aangemaakt en doorgestuurd naar de questionnaire pagina. In de HTML van de doelen pagina heb ik een heel stuk code weggehaald, omdat die niet gebruikt werd. Op donderdag werd ik ook helemaal gek van een bug die ervoor zorgde dat niets meer werkte op de doelen pagina. Dit bleek uiteindelijk te komen doordat ik de ID's van doelen had weggehaald in de database, en in plaats daarvan de naam als primary key had ingesteld. De HTML en JavaScript verwezen nog wel naar de ID, waardoor er veel kapot ging. Na het omschrijven van de code, werkte alles weer.
+
+Op vrijdag heb ik de ingevulde naam en e-mailadres laten opslaan in de localStorage, zodat deze kan worden meegestuurd als de questionnaire afgerond is. Het controleren of de questionnaire afgerond is, gebeurt nu compleet server-side en op basis van gegevens in de database in plaats van volledig client-side. Verder ben ik lang bezig geweest met een query die de persoonlijke doelen ophaalt. De tabel user_goals is een tussentabel, met twee foreign keys. Het is mij gelukt om zowel de data uit de tussentabel, foreign key tabel één en foreign key tabel twee op te halen, in één query. Ik wist al hoe dit in SQL moest, namelijk met een inner join, maar met Supabase had ik dit nog nooit gedaan. Omdat er maar één voorbeeld op het internet te vinden was, kostte mij dit meer tijd dan verwacht.
+
+```
+async function read_user_goals(email) {
+    const reponse = await supabase
+        .from("user_goals")
+        .select(`
+        id,
+        email,
+        goal,
+        streak,
+        user:email ( name ),
+        goal:goal ( name )
+        `)
+        .eq("email", email)
+
+    return reponse.data
+}
+```
+
+Op donderdag kwam tevens het nieuws dat Chippr het project van de API uit de handen van de student(en) had genomen, en hier zelf mee aan de slag was gegaan. Zo kregen wij op donderdagavond ineens een complexe API opgeleverd, terwijl wij nog maar 4 dagen voor het project hadden. Onze coach Vasilis was niet bereikbaar, dus heb ik met Koop overlegd wat wij hier nu mee moeten doen. Hij adviseerde ons om verder te gaan met onze eigen database en de oude API, en verzekerde ons ervan dat dit echt niet ten koste zou gaan van het cijfer of de kwaliteit van het product dat wij gaan opleveren.
+
+## Sprint 5
+**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
+**Live demo:** [Heroku app](https://so-nuts.herokuapp.com/)
+
 ...
