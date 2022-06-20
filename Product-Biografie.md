@@ -182,6 +182,8 @@ async function read_user_goals(email) {
 
 Op donderdag kwam tevens het nieuws dat Chippr het project van de API uit de handen van de student(en) had genomen, en hier zelf mee aan de slag was gegaan. Zo kregen wij op donderdagavond ineens een complexe API opgeleverd, terwijl wij nog maar 4 dagen voor het project hadden. Onze coach Vasilis was niet bereikbaar, dus heb ik met Koop overlegd wat wij hier nu mee moeten doen. Hij adviseerde ons om verder te gaan met onze eigen database en de oude API, en verzekerde ons ervan dat dit echt niet ten koste zou gaan van het cijfer of de kwaliteit van het product dat wij gaan opleveren.
 
+Tijdens de vierde sprint ben ik elke avond, op die van mijn verjaardag na, nog aan het werk geweest. Voor de vijfde sprint is dit helaas ook het plan, omdat wij in tijdsnood verkeren.
+
 ## Sprint 5
 **Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
