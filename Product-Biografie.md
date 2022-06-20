@@ -33,7 +33,6 @@ Vanwege het feit dat ik zoveel moeite had om dingen te maken zonder de API heb i
 
 Uiteraard heb ik Lisanne haar code weer bestudeerd, zodat ik de hele app natuurlijk begrijp. Om dit nog leerzamer te maken heb ik de comments in de JavaScript gezet, zowel voor mijzelf als voor andere developers.
 
-
 ## Sprint 3
 **Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
@@ -69,9 +68,9 @@ goal_name: checkbox.value[1]: {
 Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht.
 
 ## Sprint 4
-**Data:** Maandag 13 juni 2022 - woensdag 17 juni 2022  
-**Code:** [GitHub]()  
-**Live demo:** [Heroku app]()
+**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
+**Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
 
 Maandag heb ik in Adobe XD een nieuw design voor de goals pagina vormgegeven. Uit het feedback moment van Winnie kwam dat zij toch echt weel meerwaarde ziet in het behouden van de navigatiebalk en elementen in de dashboard. Volgens haar zijn het dingen die het meer ons eigen maken, zoals bijvoorbeeld de quote. Deze week ga ik daarom kijken hoe we het gaan incorporeren op een manier waar wij zelf ook tevreden mee zijn. Ook heb ik alvast een beginnetje gemaakt met het Adobe XD design in CSS zetten, wat foto bestanden opgeruimd en de oplossing in het Design Rationale geschreven. 
 
@@ -80,11 +79,6 @@ Maandag heb ik in Adobe XD een nieuw design voor de goals pagina vormgegeven. Ui
 Op dinsdag hebben wij eindelijk de knoop doorgehakt en besloten om toch maar een eigen database op te zetten en op basis daarvan de goals pagina te maken. Zodat we de feedback van Vasilis over wat er gebeurd bij verschillende soorten vragen makkelijker en sneller kunnen toepassen, aangezien de kans klein is dat we nog op tijd een API krijgen die deze kenmerken bevat. Verschillende soorten vragen heb ik vormgegeven in Adobe XD, maar vanwege de tijd gaan we ons toch focussen op één soort.
 
 Deze week nam ik de taak op mij om uit data op te halen en deze te renderen in HTML. Ik heb een for each geschreven voor ieder doel en deze vormgegeven. De zelfgemaakte database geeft meer ruimte voor variërende dynamische content. Nu had ik de mogelijkheid om bijpassende iconen gelijk al per doel toe te voegen. Ondertussen heb ik ook alle CSS in één bestand verplaatst. Bovendien heb ik een login pagina gemaakt en Lisanne geholpen (ja, die zagen jullie zeker niet aankomen hé) met wat dingen hierin zoals hoe je de button koppelt als deze buiten de form staat en gerenderde HTML waar de labels niet goed gekoppeld werden. Tussendoor heb ik een paar keer de routes veranderd zodat de customer journey fijn verloopt. De onboarding staat nu ook in een positievere toon op één scherm (3-4 schermen worden aangeraden voor onboardings, maar Koop wilde dit graag in 1 dus speciaal voor hem!) 
-
-
-
-
-
 
 # Lisanne
 
@@ -141,3 +135,10 @@ Tenslotte heb ik Farrahton geholpen met drie bugs die zij had, waardoor ze niet 
 ![](https://user-images.githubusercontent.com/90243819/173235414-10fefc11-db52-43ca-b02b-418bda675fac.JPG)
 
 Wat wij wel vervelend vinden, is dat wij de vierde sprint ingaan zonder een volledig werkende API ontvangen te hebben. De questionnaire is nog steeds niet compleet en de andere data is nog helemaal niet ingevuld. Hierdoor worden wij belemmerd in onze voortgang. Ik vraag meerdere keren per week naar een voorbeeld van de data, maar we krijgen maar niets binnen. De woordvoerder van Chippr zegt dat hij dit ook vervelend vindt, en dat dit komt doordat het studenten zijn die aan de API werken.
+
+## Sprint 4
+**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
+**Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
+
+...
