@@ -37,4 +37,4 @@ Naar aanleiding van het gesprek met Winnie zijn we tot de conclusie gekomen om a
 **Code startpunt:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
 **Live demo startpunt:** [Heroku app](http://so-nuts-sprint-4.herokuapp.com/)
 
-In de laatste sprint ligt onze focus op het opleveren van een functioneel product. Het is voor ons een uitdaging om alles op tijd af te krijgen, dus als dit lukt is het al een opluchting. Lisanne gaat...
+In de laatste sprint ligt onze focus op het opleveren van een functioneel product. Het is voor ons een uitdaging om alles op tijd af te krijgen, dus als dit lukt is het al een opluchting. Lisanne gaat ervoor zorgen dat het mogelijk is om persoonlijke doelen in onze database toe te voegen en aan te passen, terwijl Farrahton de profielpagina aanmaakt en de puntjes op de i zet qua ontwerp. Als er tijd over is, gaan wij de overgebleven taken onderverdelen en oppakken. Naast de technische taken, moeten wij ons ook richten op de documentatie. Kortom: we gaan een zware week tegemoet.
