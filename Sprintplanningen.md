@@ -16,7 +16,7 @@ Aangezien we nog niet helemaal tevreden waren met de CSS voor de questionnaire, 
 
 # Sprint 3
 **Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
-**Code startpunt:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
+**Code startpunt:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
 **Live demo startpunt:** [Heroku app](http://so-nuts-sprint-2.herokuapp.com/)
 
 Dinsdag zijn we van 11:00 tot 15:00 volgeboekt met meetings. We beginnen met Wouter de lead front-end developer, daarna Winnie de user experience designer en als laatste met Vasilis. Op basis daarvan hebben we besloten om prioriteit te geven aan user story twee. Hier gaat Farrahton aan werken, dus het kiezen uit doelen, de frequentie ervan en dit opsturen om in een lijst te zetten die je kan afvinken als streak.
@@ -27,7 +27,14 @@ Nu de API tevens 'zo goed als' is aangeleverd, gaat Lisanne zich focussen op het
 
 # Sprint 4
 **Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
-**Code startpunt:** [GitHub] (https://github.com/lisannevvliet/so-nuts/tree/sprint-3)
+**Code startpunt:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
 **Live demo startpunt:** [Heroku app](http://so-nuts-sprint-3.herokuapp.com/)
 
-Naar aanleiding van het gesprek met Winnie zijn we tot de conclusie gekomen om alleen een profiel icoon en pagina toe te voegen aan de doelen pagina. Ook hebben wij ons er maar bij neergelegd dat verdere data uit de API het niet helemaal gaat worden. Daarom gaan we deze week focussen op het neerzetten van een database en op basis hiervan de doelen pagina te vullen. Wij willen namelijk het liefst geen dummy data in onze meesterproef, waardoor dit een mooiere oplossing is. 
+Naar aanleiding van het gesprek met Winnie zijn we tot de conclusie gekomen om alleen een profiel icoon en pagina toe te voegen aan de doelen pagina. Ook hebben wij ons er maar bij neergelegd dat verdere data uit de API het niet helemaal gaat worden. Daarom gaan we deze week focussen op het neerzetten van een database en op basis hiervan de doelen pagina te vullen. Wij willen namelijk het liefst geen dummy data in onze meesterproef, waardoor dit een mooiere oplossing is.
+
+# Sprint 5
+**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
+**Code startpunt:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
+**Live demo startpunt:** [Heroku app](http://so-nuts-sprint-4.herokuapp.com/)
+
+In de laatste sprint ligt onze focus op het opleveren van een functioneel product. Het is voor ons een uitdaging om alles op tijd af te krijgen, dus als dit lukt is het al een opluchting. Lisanne gaat...
