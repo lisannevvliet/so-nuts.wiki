@@ -12,10 +12,10 @@ Hoe kan een digitale tool ervoor zorgen dat gepensioneerden gestimuleerd worden 
 Voorafgaand de questionnaire en het opstellen van de doelen, wordt de gebruiker geïnformeerd over wat ze te verwachten staat. Dit is vooral belangrijk vanwege het feit dat dit veel gaat worden. Persoonlijk zouden wij er ook nog voor kiezen om een optie te geven om bijvoorbeeld de questionnaire over te slaan, maar aangezien de content gebaseerd moet zijn op specifieke persoonlijke omstandigheden snappen we dat dit niet de bedoeling is. Na de onboarding is alles op een minimalistische en intuïtieve manier vormgegeven voor een fijne gebruikservaring. De lange vragenlijst is opgesplitst om het minder te laten lijken voor de gebruiker. Eenmaal ingevuld krijgen ze een pagina te zien waarop ze hun doelen kunnen uitkiezen en personaliseren. De meeste stimulatie zit hem in het streak element en een challenge in de SO-NUTS. De challenge is gebaseerd op een antwoord uit de questionnaire. Als je een partner hebt (die ook SO-NUTS gebruikt) kan je tegen hen spelen, maar als je alleenstaand bent kan tegen een andere SO-NUTS gebruiker de uitdaging aangaan. Hierin passen we loss aversion toe, een principe waar verlies heftiger aanvoelt voor iemand dan winst, want je koestert wat je al hebt. 
 
 # Code uitleg op basis van de customer journey
- 
+
 Kort gezegd, met behulp van onze eigen database is het mogelijk dat gebruikers een eigen profiel aanmaken en hierna doelen kunnen uitkiezen. Deze worden voor iedere unieke gebruiker opgeslagen en kunnen afgevinkt worden om een streak bij te houden van de gebruiker zijn/haar uitgekozen doelen. Belangrijk om te benoemen is dat de werking van de code ook in comments te vinden is. 
 
- 
+
 Laten we beginnen bij het begin. Als eerste krijgt de gebruiker een login pagina te zien. Gezien het feit dat Chippr graag een app wil, is het ook mogelijk dat mensen SO-NUTS installeren als Progressive Web App. Op het moment dat de gegevens ingevuld zijn en er op login of registreer wordt geklikt, wordt er een formulier met een POST-request verstuurd naar de server. Dan wordt gecheckt of de gebruiker al bestaat in de Supabase database met users. Als dit niet zo is dan wordt er een nieuwe user aangemaakt en wordt de gebruiker doorgestuurd naar een onboarding met een link waarin hun gegevens staan. Is het een bestaande gebruiker dan wordt er gekeken of ze de questionnaire al hebben ingevuld en worden ze op basis hiervan doorgestuurd naar de voor hen relevante pagina. 
 
 
