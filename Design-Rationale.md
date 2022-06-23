@@ -90,22 +90,25 @@ Wanneer de gebruiker de questionnaire al heeft ingevuld dan belandt hij/zij op d
 Er worden de doelnamen, doel iconen en doel categorieën uit Supabase gehaald, die vervolgens worden gebruikt voor de styling van de lijst met doelen waar men uit kan kiezen.
 
 
+```js
+   read_goals: async () => {
+        const response = await supabase
+            .from("goals")
+            .select("name, icon, category")
+
+        return response.data
+    },
+ 
 ```
 
-    read_goals: async () => {
-        const response = await supabase
-            .from("goals")
-            .select("name, icon, category")
- 
-        return response.data
-    },
- 
+```js
 .get("/", (req, res) => {
-      // Get the goals and user goals from the database.
-      Promise.all([
-      database.read_goals(),
+        // Get the goals and user goals from the database.
+        Promise.all([
+            database.read_goals(),
+            database.read_user_goals(req.query.email)
+        ])
 ```
-
 
 Als iemand een doel toevoegt dan wordt dit toegevoegd aan de user_goals tabel in de database. Door middel van foreign keys worden het doel gekoppeld aan de gebruiker.
 
