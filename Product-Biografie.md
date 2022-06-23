@@ -14,7 +14,7 @@ Dinsdag hadden wij het kennismakingsgesprek met Chippr in Utrecht. Dit nam redel
 Tijdens Hemelvaart-weekend ben ik evengoed verder gaan coderen. Ik wilde graag nog een onboarding hebben voordat de questionnaire begint. Hiervoor heb ik bijpassende illustraties die wat zelfspot bevatten gebruikt. Er was nog wel wat twijfel over hoeveel schermen en wat voor content ik hierop precies wilde weergeven, aangezien we nog niet de API hadden met alle informatie die er te vinden zal zijn in de web app. Daarom heb ik snel wat verzonnen ‘placeholder’ tekst geschreven. Misschien werkt het en misschien ook niet. Ook was ik verder gegaan aan de multi step form. Ik liep wel tegen aan paar probleempjes aan met een if else waarin de index niet helemaal goed ging. Aangezien het weekend was, besloot ik om hier maandag met Lisanne naar te kijken, want op dit soort momenten is het top dat we een duo zijn. Ik had namelijk het vermoede dat er een quick fix voor zou zijn waar ik overheen keek en met een fris paar ogen komt dit wel opgelost. Ik wilde nog localStorage toepassen, zodat een gebruiker/mens de onboarding maar één keer te zien krijgt, maar zette dit liever op de to-do list voor later. Gezien het feit dat zowel de onboarding als de questionnaire op het eind maar één keer getoond hoeven te worden.
 
 ## Sprint 2
-**Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022
+**Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-2.herokuapp.com/)
 
@@ -34,7 +34,7 @@ Vanwege het feit dat ik zoveel moeite had om dingen te maken zonder de API heb i
 Uiteraard heb ik Lisanne haar code weer bestudeerd, zodat ik de hele app natuurlijk begrijp. Om dit nog leerzamer te maken heb ik de comments in de JavaScript gezet, zowel voor mijzelf als voor andere developers.
 
 ## Sprint 3
-**Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022
+**Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-3.herokuapp.com/)
 
@@ -68,7 +68,7 @@ goal_name: checkbox.value[1]: {
 Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht.
 
 ## Sprint 4
-**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022
+**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
 
@@ -99,7 +99,7 @@ De eerste week bestond maar uit drie dagen door Hemelvaart. Op maandag was de ki
 Dinsdag hadden wij in de ochtend en middag het kennismakingsgesprek met Chippr in Utrecht. Toen wij terug in Amsterdam waren, besloten wij meteen aan de slag te gaan. Wij besloten dat we geen desktop-variant van het project gaan maken, omdat Chippr er een app van maakt. Farrahton wilde graag werken aan de questionnaire, zowel het ontwerp als ervoor zorgen dat elke vraag in een nieuw scherm getoond wordt en het mogelijk is om hierbinnen heen en weer te navigeren. Eerst leek het mij handig om hier gelijktijdig aan te werken, maar overleg besloten we dat het fijner was als zij dit alleen zou doen. Ik begon te werken aan het inladen van de data en hielp tussendoor met het inladen van een custom font. Hoewel wij nog geen URL van de API hadden, kregen wij twee reponses toegestuurd, zowel de questionnaire zelf als de ingevulde antwoorden van een gebuiker. Hiermee kon ik aan de slag. Ik zorgde ervoor dat de data uit de JSON correct werd getoond in de HTML en dat alles klaarstond voor als wij de API URL zouden ontvangen, door o.a. node-fetch alvast te installeren. De verschillende soorten antwoordopties vertaalde ik naar de bijbehorende HTML-elementen, en onder de vragen laadde ik het antwoord in dat opgeslagen was in de JSON, om te oefenen met het koppelen van de antwoorden aan de bijbehorende vragen.
 
 ## Sprint 2
-**Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022
+**Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-2.herokuapp.com/)
 
@@ -123,7 +123,7 @@ Nadat Farrahton twee modules had aangemaakt, één van elke pagina, heb ik de mo
 Op vrijdag kwam de back-ender van Chippr weer met een nieuwe JSON, waarop ik onze code zo had aangepast dat het dit zou kunnen accommoderen. Toen op vrijdagavond de API eindelijk gevuld werd met gegevens, was de JSON die de API teruggaf toch anders dan degene die de back-ender ons had gestuurd. Farrahton en ik hebben samen gewerkt aan het aanpassen van onze code zodat zowel de locale JSON als die uit de API correct vertaald zou worden in de HTML. Het was de afgelopen even puzzelen aan hoe we de samenwerking zouden aanpakken. We hebben besloten dat Farrahton de grotere primaire taken op haar neemt, terwijl ik de bugs oplos en de optionele taken implementeer. Zo leren wij beiden genoeg van het project en is de taakverdeling eerlijker verdeelt. Voor mij persoonlijk is de grootste uitdaging van dit project dan ook niet het technische aspect, maar het samenwerken. Ons kennisniveau ligt ver uit elkaar, dus is het even zoeken naar een manier die voor ons beide fijn werkt. Afgelopen sprint hebben wij hier veel over gesproken en zijn wij tot afspraken gekomen om de samenwerking soepeler te laten verlopen.
 
 ## Sprint 3
-**Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022
+**Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-3.herokuapp.com/)
 
@@ -144,7 +144,7 @@ Tenslotte heb ik Farrahton geholpen met drie bugs die zij had, waardoor ze niet 
 Wat wij wel vervelend vinden, is dat wij de vierde sprint ingaan zonder een volledig werkende API ontvangen te hebben. De questionnaire is nog steeds niet compleet en de andere data is nog helemaal niet ingevuld. Hierdoor worden wij belemmerd in onze voortgang. Ik vraag meerdere keren per week naar een voorbeeld van de data, maar we krijgen maar niets binnen. De woordvoerder van Chippr zegt dat hij dit ook vervelend vindt, en dat dit komt doordat het studenten zijn die aan de API werken.
 
 ## Sprint 4
-**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022
+**Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
 
@@ -185,7 +185,7 @@ Op donderdag kwam tevens het nieuws dat Chippr het project van de API uit de han
 Tijdens de vierde sprint ben ik elke avond, op die van mijn verjaardag na, nog aan het werk geweest. Voor de vijfde sprint is dit helaas ook het plan, omdat wij in tijdsnood verkeren.
 
 ## Sprint 5
-**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022
+**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
 **Live demo:** [Heroku app](https://so-nuts.herokuapp.com/)
 
