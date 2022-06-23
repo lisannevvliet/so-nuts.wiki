@@ -14,7 +14,7 @@ Voorafgaand de questionnaire en het opstellen van de doelen, wordt de gebruiker 
 
 # Code uitleg op basis van de customer journey
  
-Kort gezegd, met behulp van onze eigen database is het mogelijk dat gebruikers een eigen profiel aanmaken en hierna doelen kunnen uitkiezen. Deze worden voor iedere unieke gebruiker opgeslagen en kunnen afgevinkt worden om een streak bij te houden van de gebruiker zijn/haar uitgekozen doelen.
+Kort gezegd, met behulp van onze eigen database is het mogelijk dat gebruikers een eigen profiel aanmaken en hierna doelen kunnen uitkiezen. Deze worden voor iedere unieke gebruiker opgeslagen en kunnen afgevinkt worden om een streak bij te houden van de gebruiker zijn/haar uitgekozen doelen. Belangrijk om te benoemen is dat de werking van de code ook in comments te vinden is. 
 
  
 Laten we beginnen bij het begin. Als eerste krijgt de gebruiker een login pagina te zien. Gezien het feit dat Chippr graag een app wil, is het ook mogelijk dat mensen SO-NUTS installeren als Progressive Web App. Op het moment dat de gegevens ingevuld zijn en er op login of registreer wordt geklikt, wordt er een formulier met een POST-request verstuurd naar de server. Dan wordt gecheckt of de gebruiker al bestaat in de Supabase database met users. Als dit niet zo is dan wordt er een nieuwe user aangemaakt en wordt de gebruiker doorgestuurd naar een onboarding met een link waarin hun gegevens staan. Is het een bestaande gebruiker dan wordt er gekeken of ze de questionnaire al hebben ingevuld en worden ze op basis hiervan doorgestuurd naar de voor hen relevante pagina. 
