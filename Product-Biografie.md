@@ -85,6 +85,39 @@ Ik had al in mijn achterhoofd om anders als oplossing voor de gekke + button voo
 
 Op vrijdag was ik net te laat voor het gesprek dat we graag wilden hebben met een docent dat uiteindelijk Koop werd. Toch heb ik alles wat hierin besproken is van Lisanne gehoord.
 
+## Sprint 5
+**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
+**Live demo:** [Heroku app](https://so-nuts.herokuapp.com/)
+ 
+Op maandag ging ik alleen naar de meeting met Winnie, aangezien het voor mij het relevantste is in dit project. Ik was bezig met het ontwerp voor de profiel pagina. Tussendoor heb ik ook wat optimalisaties gedaan op basis van de lighthouse reports. Zo heb ik een meta description toegevoegd, de font faces als inline css erin gezet voor de first paint en performance te verbeteren en de toegankelijkheid verbeterd met aria-labels. 
+ 
+Ik had geprobeerd om tussendoor even op basis van de enter key de volgende knop te kunne besturen. Dit heb ik echter nooit gepusht, omdat ik dacht dat het niet werkte. Achteraf gezien, nadat Lisanne het op haar manier had toegevoegd bleek dat dit wel gewoon werkte, maar alleen bij de delen met een input type text. Momenten zoals deze zijn vaak voorgekomen tijdens de samenwerking. Ik schreef code en dan werkte het niet helemaal, waardoor ik het deletete, stashde, kwijtraakte tijdens een commit/merge/stash of dat Lisanne het vervolgens op haar laptop typte en pushde. Zo had ik het toevoegen van de category gewoon goed gedaan op een komma na, maar maakte ik vervolgens de fout door het vergeten van een hoofdletter… Het blijft een ding hé interpunctie foutjes tijdens coderen. 
+ 
+Heel belangrijk vinden de opdrachtgevers het om voeding en beweging content goed van elkaar te onderscheiden door middel van bijvoorbeeld kleur. Daarom heb ik dit in de HTML dynamisch gemaakt met een <code>{{#ifCond}}</code> en een classList toegevoegd voor de styling van de bewegingsdoelen. 
+ 
+Op de doelenpagina zouden we nog een verwijder functie en een progress bar per doel toevoegen. Dit was echt een priegelwerkje qua positionering, dus helaas nam dit redelijk wat tijd in beslag. Met de nieuwe aanpak voor het verhogen van de streak refreshed de pagina. Aangezien ik wel animaties wilde toepassen om te indiceren aan de gebruiker dat er geklikt is op de plus knop moest ik dit precies goed timen en opzoeken hoe dit te doen is. Ik kwam window.requestAnimationFrame() tegen en had dit geprobeerd, maar heb dit uiteindelijk niet gebruikt. Als de gebruiker de limiet van 21 heeft gehaald dan wille we natuurlijk een andere animaties om te laten zien dat het compleet voltooid is. Hiervoor heb ik een if else geschreven. Hiervoor twijfelde ik heel erg of ik het uit de streak, value of uit de span wilde halen. Uiteindelijk heb ik gekozen voor de textContent van de span. Het was ook even puzzelen waar ik die if else nou precies moest schrijven ik dacht eerst nog onder de eventListener en wel in de forEach, maar het bleek dat de if boven de eventListener moest en de else erin. 
+ 
+```js
+        // Check if the streak is 21.
+        if ($$(".repetition_change")[index].textContent == 21) {
+            $$(".checkmark_plus")[index].classList.add("hide_plus")
+            $$(".checkmark_check_icon")[index].classList.add("checkmark_check_icon_animation")
+            $$(".checkmark")[index].classList.add("no_cursor")
+        } else {
+            element.addEventListener("click", () => {
+                // Submit the hidden form.
+                $$(".increase_streak")[index].submit()
+            })
+        }
+```
+
+De delete goal styling wilde ik met de three dots als een drop down menu maken, omdat dat eerder een minimalistische app ‘look’ heeft dan een vuilnisbakje. Een kruisje voelde ook alsof deze te vaak gebruikt werd voor andere dingen, dus de drie puntjes waren hier een goede oplossing voor.
+ 
+
+De laatste dag heb ik ongebruikte fonts verwijderd, de images folder opgeruimd, responsiveness op Android opgelost, de toegankelijkheid geoptimaliseerd en een favicon in elkaar gezet. Bovendien heb ik de taak van de Design Rationale op mij genomen, om te laten zien dat ik de code begrijp. Ik had het nog wel uitgebreider kunnen doen, maar in de code zelf staan ook al heel veel comments dus het op volgorde van de customer journey uitleggen leek mij het handigste en minst herhalend/overbodig. 
+
+
 # Lisanne
 
 ## Sprint 1
