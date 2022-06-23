@@ -20,8 +20,7 @@ Kort gezegd, met behulp van onze eigen database is het mogelijk dat gebruikers e
 Laten we beginnen bij het begin. Als eerste krijgt de gebruiker een login pagina te zien. Gezien het feit dat Chippr graag een app wil, is het ook mogelijk dat mensen SO-NUTS installeren als Progressive Web App. Op het moment dat de gegevens ingevuld zijn en er op login of registreer wordt geklikt, wordt er een formulier met een POST-request verstuurd naar de server. Dan wordt gecheckt of de gebruiker al bestaat in de Supabase database met users. Als dit niet zo is dan wordt er een nieuwe user aangemaakt en wordt de gebruiker doorgestuurd naar een onboarding met een link waarin hun gegevens staan. Is het een bestaande gebruiker dan wordt er gekeken of ze de questionnaire al hebben ingevuld en worden ze op basis hiervan doorgestuurd naar de voor hen relevante pagina. 
 
 
-
-```js 
+```js
 database.read_user(req.body.email)
             .then(user => {
                 // If not, create a new user in the database.
@@ -43,7 +42,7 @@ database.read_user(req.body.email)
                 }
             })
     })
- ```
+````
  
 
 Als ze de questionnaire nog moeten invullen dan wordt er uit de Chippr API (V1) gefetched naar de vragen en de domains voor de namen van de drie categorieën waarin de vragen vallen. Deze twee API-requests worden gelijktijdig uitgevoerd door de promise all methode. Hiermee wordt een herhaling van promises ingevoerd en teruggegeven als een enkele promise in een array van de resultaten van de promises.
@@ -65,7 +64,7 @@ Als ze de questionnaire nog moeten invullen dan wordt er uit de Chippr API (V1) 
                 })
             })
     })
- ```
+````
  
 
 Voor de laatste vraag verandert de knop in een dashboard knop en wordt er een POST-request gedaan voor de antwoorden die naar de webserver worden verstuurd. 
@@ -74,7 +73,9 @@ Voor de laatste vraag verandert de knop in een dashboard knop en wordt er een PO
 Wanneer de gebruiker de questionnaire al heeft ingevuld dan belandt hij/zij op de goals pagina. Op deze pagina bestaat een empty state als de gebruiker (nog) geen doelen heeft die hij/zij aan het bijhouden is in de vorm van een streak.
  
 
+
 ```js
+
 {{#ifCond user_goals.length 0}}
         <section class="empty_state">
             <img src="/images/goals/empty_state.webp" loading="lazy">
@@ -82,13 +83,15 @@ Wanneer de gebruiker de questionnaire al heeft ingevuld dan belandt hij/zij op d
             </p>
         </section>
     {{/ifCond}}
-``` 
+```
+
 
 
 Er worden de doelnamen, doel iconen en doel categorieën uit Supabase gehaald, die vervolgens worden gebruikt voor de styling van de lijst met doelen waar men uit kan kiezen.
 
 
-```js 
+```
+
     read_goals: async () => {
         const response = await supabase
             .from("goals")
@@ -97,23 +100,25 @@ Er worden de doelnamen, doel iconen en doel categorieën uit Supabase gehaald, d
         return response.data
     },
  
-   .get("/", (req, res) => {
-        // Get the goals and user goals from the database.
-        Promise.all([
-            database.read_goals(),
-``` 
+.get("/", (req, res) => {
+      // Get the goals and user goals from the database.
+      Promise.all([
+      database.read_goals(),
+```
 
 
 Als iemand een doel toevoegt dan wordt dit toegevoegd aan de user_goals tabel in de database. Door middel van foreign keys worden het doel gekoppeld aan de gebruiker.
 
  
 ```js
+
   add_user_goal: async (email, goal) => {
         await supabase
             .from("user_goals")
             .insert([{ email: email, goal: goal }])
     },
- ```
+
+```
 
 [images database]
  
@@ -140,7 +145,8 @@ In het geval dat een gebruiker meerdere doelen aanklikt is het de bedoeling dat 
                 })
         }
     })
- ```
+
+```
 
 
 Op de profielpagina wordt een quotes API aangeroepen en wordt de naam uit de URL gehaald. De hoogste streak wordt uit Supabase gehaald. Hij sorteert de streaks op oplopende volgorde en haalt maar één row op door de limiet. Als iemand een nieuwsgierig aagje is en al naar de profielpagina gaat terwijl hij/zij nog geen doelen heeft gekozen komt er 0 te staan. 
@@ -164,7 +170,8 @@ Op de profielpagina wordt een quotes API aangeroepen en wordt de naam uit de URL
         }
     }
 }
-``` 
+
+```
 
 Op de profielpagina wordt ook een GET-request gedaan naar de ingevulde antwoorden van de questionnaire te tonen. 
 
