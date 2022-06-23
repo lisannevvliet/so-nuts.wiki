@@ -86,9 +86,10 @@ Ik had al in mijn achterhoofd om anders als oplossing voor de gekke + button voo
 Op vrijdag was ik net te laat voor het gesprek dat we graag wilden hebben met een docent dat uiteindelijk Koop werd. Toch heb ik alles wat hierin besproken is van Lisanne gehoord.
 
 ## Sprint 5
-**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
+**Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
 **Live demo:** [Heroku app](https://so-nuts.herokuapp.com/)
+
  
 Op maandag ging ik alleen naar de meeting met Winnie, aangezien het voor mij het relevantste is in dit project. Ik was bezig met het ontwerp voor de profiel pagina. Tussendoor heb ik ook wat optimalisaties gedaan op basis van de lighthouse reports. Zo heb ik een meta description toegevoegd, de font faces als inline css erin gezet voor de first paint en performance te verbeteren en de toegankelijkheid verbeterd met aria-labels. 
  
