@@ -92,3 +92,10 @@
 * Plus en voeg doel toe moeten label hebben.
 * Dezelfde illustratie gebruiken op login pagina en onboarding.
 * Vrolijker maken zodra er een doel is behaald.
+
+# Final prototype presentatie feedback Wouter
+* res.write()
+* Stream rendering: mag beginnen en eindigen wanneer die wilt, in tegenstelling tot een string
+* Loading state in stream.
+* Client side hydration.
+* Allemaal voor dynamische content na response van de server.
