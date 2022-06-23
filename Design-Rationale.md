@@ -34,7 +34,7 @@ database.read_user(req.body.email)
                 }
             })
     })
-````
+```
 
 Als ze de questionnaire nog moeten invullen dan wordt er uit de Chippr API (V1) gefetched naar de vragen en de domains voor de namen van de drie categorieën waarin de vragen vallen. Deze twee API-requests worden gelijktijdig uitgevoerd door de promise all methode. Hiermee wordt een herhaling van promises ingevoerd en teruggegeven als een enkele promise in een array van de resultaten van de promises.
 
@@ -54,7 +54,7 @@ Als ze de questionnaire nog moeten invullen dan wordt er uit de Chippr API (V1) 
                 })
             })
     })
-````
+```
 
 Voor de laatste vraag verandert de knop in een dashboard knop en wordt er een POST-request gedaan voor de antwoorden die naar de webserver worden verstuurd.
 
