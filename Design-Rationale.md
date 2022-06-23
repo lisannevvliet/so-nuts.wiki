@@ -122,9 +122,13 @@ Als iemand een doel toevoegt dan wordt dit toegevoegd aan de user_goals tabel in
     },
 
 ```
+<img width="1511" alt="goals table" src="https://user-images.githubusercontent.com/92303930/175324872-ed1262a5-718e-4035-a6f5-28f64329ad27.png">
 
-[images database]
+<img width="1503" alt="user_goals table" src="https://user-images.githubusercontent.com/92303930/175324888-2cb8967c-7529-4251-b149-b569d7080731.png">
+
  
+<img width="1499" alt="users table" src="https://user-images.githubusercontent.com/92303930/175324893-53bca750-bbf2-4408-a828-1873f630844c.png">
+
 In het geval dat een gebruiker meerdere doelen aanklikt is het de bedoeling dat je pas teruggaat naar het gepersonaliseerde doelen overzicht op het moment dat alle aangeklikte doelen toegevoegd zijn en niet alleen de eerste. Daarom bestaat deze if else. 
 
  
