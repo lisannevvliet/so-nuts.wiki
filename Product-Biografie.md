@@ -16,9 +16,9 @@ Tijdens Hemelvaart-weekend ben ik evengoed verder gaan coderen. Ik wilde graag n
 **Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
 **Live demo:** [Heroku app](https://so-nuts-sprint-2.herokuapp.com/)
 
-- CSS design v2. Paar responsiveness dingen aangepast. 
+Het is altijd fijn om meerdere versies van iets te hebben. Daarom heb ik een tweede versie gemaakt van de questionnaire. Eén waar zowel wij als de opdrachtgever meer tevreden over zijn.
 
-We kregen steeds langere JavaScript code, waardoor we toch echt de modules gingen moesten gaan implementeren zoals we bij WAFS hebben geleerd. Ik begon hier met het maken van nieuwe JS files per pagina in plaats van per functie.
+We kregen steeds langere JavaScript code, waardoor we toch echt de modules gingen implementeren, zoals we bij WAFS hebben geleerd. Ik begon hier met het maken van nieuwe JS files per pagina in plaats van per functie.
 
 Tijdens de poging tot een eerst concept voor een dashboard merkte ik dat Vasilis zijn uitspraak over de een landingspagina maken voordat je aan de rest van de content begint inderdaad niet een heel handig benadering kan zijn. Ik wel iets neergezet, omdat ik niet met lege handen aan wilde komen, maar ben er niet tevreden mee. Winnie daarentegen vond het wel mooi, ook nadat ik nog een keer zei dat wij het niet mooi vonden en het wilde aanpassen. Ook tijdens de design reviews verschilden de meningen hierover of we dan wel of niet willen focussen.
 
