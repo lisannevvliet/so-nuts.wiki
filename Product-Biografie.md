@@ -64,7 +64,7 @@ goal_name: checkbox.value[1]: {
 ]
 ```
 
-Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht.
+Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht. 
 
 ## Sprint 4
 **Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
@@ -100,17 +100,22 @@ Heel belangrijk vinden de opdrachtgevers het om voeding en beweging content goed
 Op de doelenpagina zouden we nog een verwijder functie en een progress bar per doel toevoegen. Dit was echt een priegelwerkje qua positionering, dus helaas nam dit redelijk wat tijd in beslag. Met de nieuwe aanpak voor het verhogen van de streak refreshed de pagina. Aangezien ik wel animaties wilde toepassen om te indiceren aan de gebruiker dat er geklikt is op de plus knop moest ik dit precies goed timen en opzoeken hoe dit te doen is. Ik kwam window.requestAnimationFrame() tegen en had dit geprobeerd, maar heb dit uiteindelijk niet gebruikt. Als de gebruiker de limiet van 21 heeft gehaald dan wille we natuurlijk een andere animaties om te laten zien dat het compleet voltooid is. Hiervoor heb ik een if else geschreven. Hiervoor twijfelde ik heel erg of ik het uit de streak, value of uit de span wilde halen. Uiteindelijk heb ik gekozen voor de textContent van de span. Het was ook even puzzelen waar ik die if else nou precies moest schrijven ik dacht eerst nog onder de eventListener en wel in de forEach, maar het bleek dat de if boven de eventListener moest en de else erin. 
  
 ```js
-        // Check if the streak is 21.
-        if ($$(".repetition_change")[index].textContent == 21) {
-            $$(".checkmark_plus")[index].classList.add("hide_plus")
-            $$(".checkmark_check_icon")[index].classList.add("checkmark_check_icon_animation")
-            $$(".checkmark")[index].classList.add("no_cursor")
-        } else {
-            element.addEventListener("click", () => {
-                // Submit the hidden form.
-                $$(".increase_streak")[index].submit()
-            })
-        }
+  $$(".checkmark").forEach((element, index) => {
+        // Show the check animation.
+        $$(".checkmark")[index].classList.add("checkmark_click_animation")
+
+        // Check if the streak is 21.
+        if ($$(".repetition_change")[index].textContent == 21) {
+            $$(".checkmark_plus")[index].classList.add("hide_plus")
+            $$(".checkmark_check_icon")[index].classList.add("checkmark_check_icon_animation")
+            $$(".checkmark")[index].classList.add("no_cursor")
+        } else {
+            element.addEventListener("click", () => {
+                // Submit the hidden form.
+                $$(".increase_streak")[index].submit()
+            })
+        }
+    })
 ```
 
 De delete goal styling wilde ik met de three dots als een drop down menu maken, omdat dat eerder een minimalistische app ‘look’ heeft dan een vuilnisbakje. Een kruisje voelde ook alsof deze te vaak gebruikt werd voor andere dingen, dus de drie puntjes waren hier een goede oplossing voor.
