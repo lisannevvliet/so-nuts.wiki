@@ -20,8 +20,7 @@ Tijdens Hemelvaart-weekend ben ik evengoed verder gaan coderen. Ik wilde graag n
 
 We kregen steeds langere JavaScript code, waardoor we toch echt de modules gingen moesten gaan implementeren zoals we bij WAFS hebben geleerd. Ik begon hier met het maken van nieuwe JS files per pagina in plaats van per functie.
 
-Tijdens de poging tot een eerst concept voor een dashboard merkte ik dat Vasilis zijn uitspraak over de een landingspagina maken voordat je aan de rest van de content begint inderdaad niet een heel handig benadering kan zijn. Ik wel iets neergezet, omdat ik niet met lege handen aan wilde komen, maar ben er niet tevreden mee. Winnie daarentegen vond het wel mooi, ook nadat ik nog een keer zei dat wij het niet mooi vonden en het wilde aanpassen. Ook tijdens de design reviews verschilden de meningen hierover of we dan wel of niet willen focussen
-<!-- volgens mij zeg ik hierboven ook veel over week 3 -->
+Tijdens de poging tot een eerst concept voor een dashboard merkte ik dat Vasilis zijn uitspraak over de een landingspagina maken voordat je aan de rest van de content begint inderdaad niet een heel handig benadering kan zijn. Ik wel iets neergezet, omdat ik niet met lege handen aan wilde komen, maar ben er niet tevreden mee. Winnie daarentegen vond het wel mooi, ook nadat ik nog een keer zei dat wij het niet mooi vonden en het wilde aanpassen. Ook tijdens de design reviews verschilden de meningen hierover of we dan wel of niet willen focussen.
 
 Ik heb twee soorten navigatiebalken ontworpen. Degene met de 'pop-up' sloeg goed aan bij Winnie.
 
@@ -40,31 +39,107 @@ Deze week heb ik mij vooral gefocust op user story twee.
 
 “Als gebruiker, wil ik na voltooien van de intake 2 lijsten met aanbevelingen krijgen (gericht op bewegen en voeding), zodat je op basis van deze lijst een keuze kan maken aan welke onderwerpen je moet gaan werken.”
 
-Aangezien de API nog steeds niet gevuld is met genoeg data, maar we het toch dynamisch willen houden, heb ik het gedaan met de twee voorbeelden die er wel in zijn te vinden: peulvruchten en groenten. Vanwege mogelijke merge conflicten heb ik een nieuwe route aangemaakt om in te werken. Ook omdat we niet helemaal tevreden zijn met de dashboard leek mij dit een goed idee, want op deze manier kan dit mogelijk de nieuwe dashboard pagina worden.
+Aangezien de API nog steeds niet gevuld is met genoeg data, maar we het toch dynamisch willen houden, heb ik het gedaan met de twee voorbeelden die er wel in zijn te vinden: peulvruchten en groenten. Vanwege mogelijke merge conflicten heb ik een nieuwe route aangemaakt om hier in te werken. Ook omdat we niet helemaal tevreden zijn met de dashboard leek mij dit een goed idee, want op deze manier kan dit mogelijk de nieuwe dashboard pagina worden.
 
-Ik begon vooral met de JavaScript (en HTML), omdat ik hier vaak langer over doe dan de CSS. Eerst maakte ik comments met de functies die nodig zijn: een doel uitkiezen, deze als HTML renderen en het afvinken wanneer je het doel hebt uitgevoerd. In de eerste instantie wilde ik het ook gelijk opslaan in de localStorage, maar op een gegeven moment ging er hier iets fout door een bug in het maken van de arrays. Ik had namelijk ook moeite met het maken van een array die er zo uitziet:
+Ik begon met de JavaScript (en HTML), omdat ik hier het meeste moeite mee heb. Eerst maakte ik comments met de functies die nodig zijn: een doel uitkiezen, HTML renderen en het afvinken wanneer je het doel hebt uitgevoerd. 
+
+De doelen wilde ik toevoegen aan een array. Aangezien je uit doelen kiest hebben deze een input type checkbox. Hier loop ik overheen om alleen de chexkboxes die :checked zijn toe te voegen. Omdat we nog niet wisten of de mensen het handmatig invullen of niet heb ik de tijdsduur en herhaling values eruit gehaald en hiet overheen gelooped. Het toevoegen van de index, was iets dat ik met de hulp van Lisanne voor elkaar heb gekregen. Ik was even vergeten dat je dit ook nodig heb naast de querySelectorAll. E
 
 ```js
-[ 
-	{ 
-goal_name: checkbox.value[0]: {
+    // Add a goal.
+    function add_goal(e) {
+        // Prevent the submit from refreshing the page.
+        e.preventDefault()
+        // Only put the checked checkboxes in an array.
+        let checkboxes = $$('input[name="goal"]:checked')
+        let total_repetition = $$("[name=repetition]")
+        let timeframe = $$("[name=timeframe]")
+
+        // Push the values of the inputs in the array.
+        checkboxes.forEach((checkbox, index) => {
+            goal_array.push({
+                name: checkbox.value,
                 repetition: 0,
                 total_repetition: total_repetition[index].value,
                 timeframe: timeframe[index].value,
-                completed: false
-	}
-} 
-goal_name: checkbox.value[1]: {
-                repetition: 0,
-                total_repetition: total_repetition[index].value,
-                timeframe: timeframe[index].value,
-                completed: false
-	}
-}
-]
+                completed: false,
+            })
+        })
+
+        // Save the goal array into the localStorage JSON.
+        put_goal_in_list_item(goal_array, unordered_goal_list)
+        localStorage.setItem("JSON_all_goals", JSON.stringify(goal_array))
+        // Reset the form.
+        this.reset()
+        // Close the popup to create a goal.
+        $("form").classList.remove("show_popup")
+    }
 ```
 
-Ik wist alleen nog niet hoe ik dit voor elkaar kreeg met dynamische content. Iets waar ik veel tegenaan liep tijdens het coderen van deze opdracht. 
+
+Het renderen van de HTML is iets wat ik tijdens de minor wel al vaker heb gedaan, dus dit ging wat soepeler. Het was meer een ding of ik dit keer voor een forEach ging kiezen of een for loop net zoals ik aan het begin van de minor heb geleerd. 
+
+```js
+ // Render HTML. 
+    function put_goal_in_list_item(goal_array, unordered_goal_list) {
+        for (let i = 0; i < goal_array.length; i++) {
+
+            unordered_goal_list.insertAdjacentHTML('beforeend', `
+                <li>
+                    <article>
+                        <strong>${goal_array[i].name}</strong>
+                        <p>
+                            <span class="repetition_change">${goal_array[i].repetition}</span>
+                            /${goal_array[i].total_repetition} ${goal_array[i].timeframe}
+                        </p> 
+                    </article>
+                    <label for="goal_${[i]}">
+                        <i>+</i>
+                        <input type="checkbox" data-index=${[i]} name="goal_${[i]}" id="goal_${[i]}" ${goal_array[i].completed ? "checked" : ""} />
+                    </label>
+                    <div id="goal_progress">
+                        <div></div>
+                    </div>
+                </li>`)
+        }
+    }
+```
+
+Als laatste ging ik aan de slag met het afvinken van het doel. Je wilt dat degene dat degene die je aanklikt overeenkomt met degene die je wilt afvinken. Dit deeed ik op basis van de data-index. Vervolgens wil ik dat de repetition omhoog gaat en er gecheckt wordt met een if statement of het totaal herhalingen al bereikt is of niet, om op basis hiervan de textContent te veranderen. Tijdens de minor kreeg ik een paar keer te horen dat ik beter === kon gebruiken ipv ==, dus dat deed ik dit keer. Zal je zien, was dit de keer dat het niet beter was. Ik had ook geprobeerd om alles op te slaan in localStorage. Dit ging goed totdat ik op een gegeven moment zag dat er meerdere arrays in elkaar kwamen. Toen ik heb ik het maar even opzij gelegd, want dat de functies werken is belangrijker dan het opslaan wat ook achteraf gedaan kan worden.
+
+```js
+    // Toggle to complete
+    function toggle_complete(e) {
+        if (!e.target.matches("input")) return
+        const index = e.target.dataset.index
+
+        goal_array[index].repetition += 1
+
+        if (goal_array[index].repetition === goal_array[index].total_repetition) {
+            goal_array[index].completed = true
+             $$("label i")[index].textContent = "✔︎"
+        } else if (goal_array[index].repetition > goal_array[index].total_repetition) {
+            goal_array[index].repetition = 0
+            goal_array[index].completed = false
+            $$("label i")[index].textContent = "+"
+        }
+
+        put_goal_in_list_item(goal_array, goal_list)
+        localStorage.setItem("goal_array", JSON.stringify(all_goals))
+    }
+
+```
+
+Aan het einde zorgde ik er natuuurlijk voor dat de functies uitgevoerd kunnen worden door de gebruiker met addEventListeners.
+
+```js
+    $(".add_goal").addEventListener("submit", add_goal)
+    $(".unordered_goal_list").addEventListener("click", toggle_complete)
+    $(".unordered_goal_list").addEventListener("click", toggle_complete)
+```
+
+
+ps. het zou kunnen dat er in de code snippets wat inconsistencies zijn. Ik had die week namelijk wat commitment issues, want ik wilde geen niet-werkende code pushen. Dit heeft helaas als gevolg dat ik ontzettend veel veranderd heb, maar niet al deze veranderingen openbaar op git heb staan. Het neemt niet weg dat ik deze week niet veel heb geleerd over het denken in computer logica en het gebruiken van arrays met meerdere values. 
 
 ## Sprint 4
 **Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
