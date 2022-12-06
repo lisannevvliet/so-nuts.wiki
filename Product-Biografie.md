@@ -2,8 +2,7 @@
 
 ## Sprint 1
 **Data:** Maandag 23 2022 - woensdag 25 mei 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-1.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)
 
 Week één bestond uit drie dagen vanwege Hemelvaart. Maandag was de kick-off van de meesterproef. In tegenstelling tot andere groepjes hadden wij pas dinsdag ons kennismakingsgesprek met onze opdrachtgever. Gelukkig betekende dit niet dat we niet al aan de slag konden, want Chippr wilde ook niet dat wij met lege handen aankwamen en gaven ons daarom de taak een stijlgids op te stellen. Aangezien ik vanuit mijn opleiding design gerelateerde skills toevoeg aan ons team ten opzichte van Lisanne die meer technisch ingesteld is, heb ik de taak van de stijlgids op mij genomen. Hiervoor heb ik onder andere inspiratie opgedaan op Pinterest en research gedaan op het gebied van design principes voor ouderen, zodat het niet gebaseerd is op eigen voorkeuren. Tevens stond een debriefing schrijven op de planning vanuit school. Dit hebben we in groepsverband gedaan met de andere studenten die aan de slag zijn met de SO-NUTS case.
 
@@ -13,8 +12,7 @@ Tijdens Hemelvaart-weekend ben ik evengoed verder gaan coderen. Ik wilde graag n
 
 ## Sprint 2
 **Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-2.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
 
 Het is altijd fijn om meerdere versies van iets te hebben. Daarom heb ik een tweede versie gemaakt van de questionnaire. Eén waar zowel wij als de opdrachtgever meer tevreden over zijn.
 
@@ -32,8 +30,7 @@ Uiteraard heb ik Lisanne haar code weer bestudeerd, zodat ik de hele app natuurl
 
 ## Sprint 3
 **Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-3.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)
 
 Deze week heb ik mij vooral gefocust op user story twee.
 
@@ -143,8 +140,7 @@ ps. het zou kunnen dat er in de code snippets wat inconsistencies zijn. Ik had d
 
 ## Sprint 4
 **Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)
 
 Maandag heb ik in Adobe XD een nieuw design voor de goals pagina vormgegeven. Uit het feedback moment van Winnie kwam dat zij toch echt weel meerwaarde ziet in het behouden van de navigatiebalk en elementen in de dashboard. Volgens haar zijn het dingen die het meer ons eigen maken, zoals bijvoorbeeld de quote. Deze week ga ik daarom kijken hoe we het gaan incorporeren op een manier waar wij zelf ook tevreden mee zijn. Ook heb ik alvast een beginnetje gemaakt met het Adobe XD design in CSS zetten, wat foto bestanden opgeruimd en de oplossing in het Design Rationale geschreven.
 
@@ -162,8 +158,7 @@ Op vrijdag was ik net te laat voor het gesprek dat we graag wilden hebben met ee
 
 ## Sprint 5
 **Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
-**Live demo:** [Heroku app](https://so-nuts.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)
 
  
 Op maandag ging ik alleen naar de meeting met Winnie, aangezien het voor mij het relevantste is in dit project. Ik was bezig met het ontwerp voor de profiel pagina. Tussendoor heb ik ook wat optimalisaties gedaan op basis van de lighthouse reports. Zo heb ik een meta description toegevoegd, de font faces als inline css erin gezet voor de first paint en performance te verbeteren en de toegankelijkheid verbeterd met aria-labels. 
@@ -203,8 +198,7 @@ De laatste dag heb ik ongebruikte fonts verwijderd, de images folder opgeruimd, 
 
 ## Sprint 1
 **Data:** Maandag 23 2022 - woensdag 25 mei 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-1.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-1)
 
 De eerste week bestond maar uit drie dagen door Hemelvaart. Op maandag was de kick-off en hadden bepaalde teams al het kennismakingsgesprek met hun bedrijf. Wij waren helaas niet één van die teams. Chippr, ons bedrijf, had ons gevraagd om voorafgaand aan het gesprek per team een stijlgids op te stellen. Daarnaast kregen wij vanuit school de opdracht om een debriefing te schrijven. Dit laatste deden wij samen met de andere drie studenten die voor het project SO-NUTS hadden gekozen. Toen wij hiermee klaar waren, besloot ik om alvast een server-side website op te zetten met Node.js. Zo konden wij de dag erop meteen beginnen met de HTML, CSS en JavaScript bestanden zelf. Ook zorgde ik ervoor dat de website op Heroku gedeployed was.
 
@@ -212,8 +206,7 @@ Dinsdag hadden wij in de ochtend en middag het kennismakingsgesprek met Chippr i
 
 ## Sprint 2
 **Data:** Maandag 30 mei 2022 - vrijdag 3 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-2.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-2)
 
 In de vrije dagen voor de tweede week had Farrahton hard gewerkt aan het verbeteren van het ontwerp, dus we hadden een goede start op maandag. Zij had een aantal JavaScript-bugs, waarvan ze dacht dat het sneller zou zijn om mij te vragen om hulp dan om hier zelf uren aan te zitten. Dat was fijn, want ik had het inderdaad vrij snel opgelost en heb plezier in het puzzelen met code. Toen dat klaar was, zorgde ik ervoor dat de onboarding maar eenmalig word getoond, door na de voltooing hiervan een item aan te maken in local storage en voortaan altijd te controleren of dit item al bestaat. Als dit het geval is, kan er meteen geredirect worden naar de questionnaire. Daarnaast leek het ons fijn als de antwoorden tussentijds worden opgeslagen in local storage, zodat de gebruiker tussendoor een pauze kan nemen en de voortgang niet verloren gaat. Om hiermee te beginnen, heb ik eerst ervoor gezorgd dat de antwoorden in een object variabele worden opgeslagen, en elke keer zodra een tekstveld aangepast wordt en een radio button/checkbox wordt veranderd overschreven wordt. Dit werkte perfect, behalve voor de vragen die zowel uit checkboxen als een tekstveld bestonden. Hiervoor heb ik een if-else statement geschreven die controleert of dit het geval is, en als dit zo is de value een uitgebreidere key geeft, zodat het niet overschreven wordt zodra de andere input aangepast wordt. Tussendoor heb ik ook nog even ervoor gezorgd dat de voortgang opgeslagen wordt in de local storage, en toegepast wordt zodra de pagina geladen wordt. Toen alle antwoorden eenmaal correct opgeslagen werden in de object variabele, zorgde ik ervoor dat deze variabele (bij elke verandering opnieuw) in de local storage wordt gezet en de antwoorden ingeladen worden bij het opnieuw bezoeken van de pagina. Omdat de ervaring met code die Farrahton en ik hebben uiteen loopt, hadden wij vooraf al besloten dat wij het belangrijk vinden dat zowel zij alle code helemaal begrijpt. Hierom hebben wij de code samen doorgelopen en comments toegevoegd. Toen dit klaar was, heb ik alvast één module geimplementeerd, zodat de code klaarstond voor het echte werk. Farrahton heeft vervolgens de code opgedeeld in twee modules, één voor elke pagina. Tegelijkertijd ontdekte ik een bug in de CSS, en heb ik de CSS omgeschreven zodat de pagina met flexbox dynamisch werd gemaakt. Ook heb ik de breedte op de desktop aangepast van mobiel naar tablet.
 
@@ -236,8 +229,7 @@ Op vrijdag kwam de back-ender van Chippr weer met een nieuwe JSON, waarop ik onz
 
 ## Sprint 3
 **Data:** Dinsdag 7 juni 2022 - vrijdag 10 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-3.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-3)
 
 De derde sprint ben ik begonnen met het opruimen en verplaatsen van een aantal CSS-eigenschappen naar de globale stylesheet. Ik kwam erachter dat CSS de onboarding niet dynamisch is, dus heb dit even geïmplementeerd middels flexbox. Verder heb ik nog een aantal details veranderd in het ontwerp, zoals dat de kleur van een knop mee veranderd met de tekst en de functie en dat de margin boven en onder de voortgangsstappen even hoog is.
 
@@ -257,8 +249,7 @@ Wat wij wel vervelend vinden, is dat wij de vierde sprint ingaan zonder een voll
 
 ## Sprint 4
 **Data:** Maandag 13 juni 2022 - vrijdag 17 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)  
-**Live demo:** [Heroku app](https://so-nuts-sprint-4.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/sprint-4)
 
 De vierde sprint begon ik met het modulariseren van de server-side JavaScript. Zo heb ik de get en post functies in losse bestanden gezet. Ook het omzetten van de antwoorden naar een compitabel formaat gebeurt nu middels een module. Daarnaast heb ik Farraton geholpen met het positioneren van de pop-up waarin nieuwe doelen kunnen worden toegevoegd, door deze bovenop de content te plaatsen en te centreren. De navigatiebalk van het dashboard stond ook niet helemaal onderaan, dus in de CSS heb ik iets aangepast om deze vast te zetten. De opties van de doelen werden, op de eerste na, niet getoond, dus dit heb ik gerepareerd. Daarnaast leek het mij handig als de voorheen geopende opties worden gesloten als de pop-up opnieuw wordt geopend. Maandagavond heb ik de JavaScript van de doelen pagina herschreven, zodat het leesbaarder, doeltreffender en efficiënter is. Terwijl ik hiermee bezig was, heb ik een aantal bugs verholpen. Zo werd er voorheen bij het toevoegen van nieuwe doelen tevens alle bestaande doelen toegevoegd, waardoor doelen er dubbel in kwamen te staan. Ook werkte het ophalen en inladen van de localStorage-doelen niet.
 
@@ -298,8 +289,7 @@ Tijdens de vierde sprint ben ik elke avond, op die van mijn verjaardag na, nog a
 
 ## Sprint 5
 **Data:** Maandag 20 juni 2022 - vrijdag 24 juni 2022  
-**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)  
-**Live demo:** [Heroku app](https://so-nuts.herokuapp.com/)
+**Code:** [GitHub](https://github.com/lisannevvliet/so-nuts/tree/main)
 
 De laatste sprint ging ik in met een onprettig gevoel. Eigenlijk wilde ik deze laatste week gebruiken om aan optimalisaties, documentaties en kleine verbeteringen te werken, maar de basisfunctionaliteit stond nog steeds niet. Op maandag ben ik hier meteen hard mee aan de slag gegaan, en heb ik ervoor gezorgd dat zowel alle doelen als de persoonlijke doelen worden opgehaald uit de database en in de HTML worden getoond. Ik heb ook met een kritische blik naar de database gekeken en vervolgens de gebruikersnaam hieruit verwijderd. Deze vragen wij namelijk nergens op, alle informatie m.b.t. de gebruiker baseren wij op het e-mailadres. Nu wordt de naam enkel nog gebaseerd op de waarde die de gebruiker invult in het invoerveld op de inlogpagina. De ingevulde naam en e-mailadres worden via URL parameters doorgegeven van pagina op pagina. Ik heb ook geëxperimenteerd met localStorage, maar uiteindelijk waren URL parameters de meest passende manier voor ons om aan de server te laten weten voor welke gebruiker die data uit de database moet gaan halen. Dit was mijn eerste keer werken hiermee, dus ik was wat tijd kwijt aan het uitzoeken hoe ik dit het beste kon implementeren.
 
